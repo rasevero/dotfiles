@@ -1,0 +1,166 @@
+// Solarized Dark ajustado
+// - fundo um pouco mais escuro (#002b36 -> #00212b)
+// - foreground principal um pouco mais suave (#839496 -> #79888a)
+// - bright_black legivel: no Solarized original ele e igual ao fundo (#002b36),
+//   por isso arquivos .tmp/.bak/*~ (cor 90 no LS_COLORS) somem
+//
+// Paleta usada
+//   fundo      #00212b   base02     #072c37   fg      #79888a   fg forte #8a9797
+//   comentario #586e75   dim (bb)   #6b8189
+//   yellow #b58900  orange #cb4b16  red #dc322f  magenta #d33682
+//   violet #6c71c4  blue   #268bd2  cyan #2aa198 green   #859900
+
+themes {
+    solarized-ajustado {
+        text_unselected {
+            base "#79888a"
+            background "#00212b"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#2aa198"
+            emphasis_2 "#859900"
+            emphasis_3 "#d33682"
+        }
+        text_selected {
+            base "#8a9797"
+            background "#072c37"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#2aa198"
+            emphasis_2 "#859900"
+            emphasis_3 "#d33682"
+        }
+        ribbon_unselected {
+            base "#00212b"
+            background "#79888a"
+            emphasis_0 "#dc322f"
+            emphasis_1 "#fdf6e3"
+            emphasis_2 "#268bd2"
+            emphasis_3 "#d33682"
+        }
+        ribbon_selected {
+            base "#00212b"
+            background "#859900"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#fdf6e3"
+            emphasis_2 "#d33682"
+            emphasis_3 "#268bd2"
+        }
+        ribbon_hover {
+            base "#00212b"
+            background "#8a9797"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#fdf6e3"
+            emphasis_2 "#d33682"
+            emphasis_3 "#268bd2"
+        }
+        table_title {
+            base "#859900"
+            background "#00212b"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#2aa198"
+            emphasis_2 "#859900"
+            emphasis_3 "#d33682"
+        }
+        table_cell_unselected {
+            base "#79888a"
+            background "#00212b"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#2aa198"
+            emphasis_2 "#859900"
+            emphasis_3 "#d33682"
+        }
+        table_cell_selected {
+            base "#8a9797"
+            background "#072c37"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#2aa198"
+            emphasis_2 "#859900"
+            emphasis_3 "#d33682"
+        }
+        list_unselected {
+            base "#79888a"
+            background "#00212b"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#2aa198"
+            emphasis_2 "#859900"
+            emphasis_3 "#d33682"
+        }
+        list_selected {
+            base "#8a9797"
+            background "#072c37"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#2aa198"
+            emphasis_2 "#859900"
+            emphasis_3 "#d33682"
+        }
+        frame_unselected {
+            base "#586e75"
+            background "#00212b"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#2aa198"
+            emphasis_2 "#859900"
+            emphasis_3 "#d33682"
+        }
+        frame_selected {
+            base "#859900"
+            background "#00212b"
+            emphasis_0 "#cb4b16"
+            emphasis_1 "#2aa198"
+            emphasis_2 "#d33682"
+            emphasis_3 "#268bd2"
+        }
+        frame_highlight {
+            base "#cb4b16"
+            background "#00212b"
+            emphasis_0 "#d33682"
+            emphasis_1 "#cb4b16"
+            emphasis_2 "#cb4b16"
+            emphasis_3 "#cb4b16"
+        }
+        exit_code_success {
+            base "#859900"
+            background "#00212b"
+            emphasis_0 "#2aa198"
+            emphasis_1 "#00212b"
+            emphasis_2 "#d33682"
+            emphasis_3 "#268bd2"
+        }
+        exit_code_error {
+            base "#dc322f"
+            background "#00212b"
+            emphasis_0 "#b58900"
+            emphasis_1 "#00212b"
+            emphasis_2 "#00212b"
+            emphasis_3 "#00212b"
+        }
+        multiplayer_user_colors {
+            player_1 "#d33682"
+            player_2 "#268bd2"
+            player_3 "#2aa198"
+            player_4 "#b58900"
+            player_5 "#859900"
+            player_6 "#6c71c4"
+            player_7 "#cb4b16"
+            player_8 "#dc322f"
+            player_9 "#8a9797"
+            player_10 "#586e75"
+        }
+        terminal_colors {
+            black "#072c37"
+            red "#dc322f"
+            green "#859900"
+            yellow "#b58900"
+            blue "#268bd2"
+            magenta "#d33682"
+            cyan "#2aa198"
+            white "#eee8d5"
+            bright_black "#586e75"
+            bright_red "#cb4b16"
+            bright_green "#586e75"
+            bright_yellow "#657b83"
+            bright_blue "#79888a"
+            bright_magenta "#6c71c4"
+            bright_cyan "#8a9797"
+            bright_white "#fdf6e3"
+        }
+    }
+}

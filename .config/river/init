@@ -13,7 +13,7 @@
 riverctl keyboard-layout -variant abnt2 -options custom:caps_mod3,custom:hjkl_mod3_arrow br
 
 # Super+Shift+Return to start an instance of ghostty
-riverctl map normal Super Return spawn ghostty
+riverctl map normal Super Return spawn zellij
 # Make ghostty window decoration server side (adds border)
 riverctl rule-add -app-id 'com.mitchellh.ghostty' ssd
 
